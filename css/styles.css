@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #e0e0e0;
+  background-color: #121212;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+header {
+  background-color: #1e1e2e;
+  padding: 1.5rem 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+header h1 {
+  color: #ff9d00;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #ff9d00;
+  color: #121212;
+  outline: 2px solid #ff9d00;
+}
+
+main {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+}
+
+main h2 {
+  color: #ff9d00;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+main h3 {
+  color: #ffbb55;
+  margin: 1.5rem 0 0.75rem 0;
+  font-size: 1.4rem;
+}
+
+main p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+main ul {
+  margin: 0.5rem 0 1.5rem 1.5rem;
+}
+
+main li {
+  margin-bottom: 0.5rem;
+}
+
+main a {
+  color: #ff9d00;
+  text-decoration: underline;
+}
+
+main a:hover,
+main a:focus {
+  color: #ffbb55;
+}
+
+figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #333;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  body {
+    padding: 0 0.75rem;
+  }
+
+  header h1 {
+    font-size: 1.9rem;
+  }
+
+  main {
+    padding: 1.5rem;
+  }
+
+  nav ul {
+    gap: 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 390px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  nav a {
+    display: block;
+  }
+
+  main {
+    padding: 1.25rem;
+  }
+
+  main h2 {
+    font-size: 1.5rem;
+  }
+
+  main h3 {
+    font-size: 1.25rem;
+  }
+}
